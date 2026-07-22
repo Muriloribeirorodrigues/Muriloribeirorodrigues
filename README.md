@@ -7,7 +7,7 @@ Atualmente, busco aprimorar minhas habilidades por meio de projetos práticos, e
 
 ---
 
-## 🌐 Where to find me
+## 🌐 Links
 
 <p align="left">
   <a href="https://linkedin.com/in/murilo-ribeiro-rodrigues-5521883a2">
