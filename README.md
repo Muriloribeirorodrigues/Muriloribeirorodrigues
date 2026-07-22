@@ -27,5 +27,3 @@ Atualmente, busco aprimorar minhas habilidades por meio de projetos práticos, e
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![Sping](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
-=Muriloribeirorodrigues&layout=compact&theme=tokyonight" />
-</p>
