@@ -27,12 +27,5 @@ Atualmente, busco aprimorar minhas habilidades por meio de projetos práticos, e
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![Sping](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Muriloribeirorodrigues&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muriloribeirorodrigues&layout=compact&theme=tokyonight" />
+=Muriloribeirorodrigues&layout=compact&theme=tokyonight" />
 </p>
